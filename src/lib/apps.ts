@@ -46,7 +46,7 @@ export const APPS: AppInfo[] = [
       ["A phrase a day", "Today's phrase, with its meaning, on the Today screen and in a home-screen widget."],
       ["Hear it", "Every phrase read aloud by the iPhone's own voice for that language, at normal speed or slowly."],
       ["Say it", "Pronunciation practice: Langli listens, shows the words it recognised, and scores how close you came."],
-      ["Phrasebook", "Hundreds of everyday phrases by topic, with the ones you've practised marked."],
+      ["Phrasebook", "Everyday phrases in five topics, with your best score on each."],
     ],
     privacy: [
       { heading: "What Langli collects", text: "No account and no personal information. There are no analytics, no advertising and no tracking. Your language, the phrases you've practised and your scores are stored only on your iPhone (and shared with Langli's own widget on the same iPhone)." },

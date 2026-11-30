@@ -7,6 +7,14 @@
   "name": "jicsaw-company",
   "compatibility_date": "2026-11-07",
   "workers_dev": true,
+  // Until jicsaw.com is this site, only the apps' support and privacy pages
+  // (the URLs in App Store Connect) and the product icons they show are
+  // routed here; routes beat the store's own routes when more specific.
+  "routes": [
+    { "pattern": "jicsaw.com/moltambo*", "zone_name": "jicsaw.com" },
+    { "pattern": "jicsaw.com/langli*", "zone_name": "jicsaw.com" },
+    { "pattern": "jicsaw.com/products/*", "zone_name": "jicsaw.com" }
+  ],
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",

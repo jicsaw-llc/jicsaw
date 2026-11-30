@@ -18,7 +18,11 @@ npm run deploy        # build + wrangler deploy
 **Where it's served (2026-11-30):** the preview
 https://jicsaw-company.jicsaw.workers.dev. jicsaw.com still serves the store
 (Talleaves, repo jicsawcompany/talleaves) until it moves to talleaves.com;
-then jicsaw.com's routes move here.
+then jicsaw.com's routes move here. Until then `wrangler.jsonc` routes only
+`jicsaw.com/moltambo*`, `jicsaw.com/langli*` and `jicsaw.com/products/*`
+(the apps' App Store support and privacy URLs, and their icons) here; CSS is
+inlined (`experimental.inlineCss`) so those pages render without the rest of
+the site.
 
 Product facts live in `src/lib/products.ts`, the apps' support and privacy
 text in `src/lib/apps.ts`: keep both true to what each product does. App
