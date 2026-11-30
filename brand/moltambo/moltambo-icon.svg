@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Moltambo: a times-table grid whose diagonals light up into a ×.
+       Coral ground, cream tiles; the × tiles solid, the rest faint. -->
+  <rect width="1024" height="1024" fill="#FF6B4A"/>
+  <g fill="#FFF4E8">
+    <g opacity="0.32">
+      <rect x="402" y="202" width="220" height="220" rx="58"/>
+      <rect x="182" y="402" width="220" height="220" rx="58"/>
+      <rect x="622" y="402" width="220" height="220" rx="58"/>
+      <rect x="402" y="622" width="220" height="220" rx="58"/>
+    </g>
+    <rect x="182" y="182" width="220" height="220" rx="58"/>
+    <rect x="622" y="182" width="220" height="220" rx="58"/>
+    <rect x="402" y="402" width="220" height="220" rx="58"/>
+    <rect x="182" y="622" width="220" height="220" rx="58"/>
+    <rect x="622" y="622" width="220" height="220" rx="58"/>
+  </g>
+  <g stroke="#FF6B4A" stroke-width="30" stroke-linecap="round">
+    <path d="M472 472L552 552M552 472L472 552"/>
+  </g>
+</svg>

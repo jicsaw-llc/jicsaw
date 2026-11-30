@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Langli: a speech bubble carrying a sound wave (speaking a new
+       language), white on deep indigo with a warm yellow accent bar. -->
+  <rect width="1024" height="1024" fill="#3A3FD8"/>
+  <path fill="#FFFFFF" d="M262 238h500c66 0 120 54 120 120v260c0 66-54 120-120 120H520L372 852c-14 11-34 1-34-17V738h-76c-66 0-120-54-120-120V358c0-66 54-120 120-120z"/>
+  <g stroke-linecap="round" stroke-width="54">
+    <path stroke="#3A3FD8" d="M322 450v76M422 386v204M522 420v136"/>
+    <path stroke="#FFC23D" d="M622 352v272"/>
+    <path stroke="#3A3FD8" d="M722 430v116"/>
+  </g>
+</svg>
