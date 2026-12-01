@@ -15,14 +15,19 @@ npm run typecheck && npm run lint && npm run build
 npm run deploy        # build + wrangler deploy
 ```
 
-**Where it's served (2026-11-30):** the preview
-https://jicsaw-company.jicsaw.workers.dev. jicsaw.com still serves the store
-(Talleaves, repo jicsawcompany/talleaves) until it moves to talleaves.com;
-then jicsaw.com's routes move here. Until then `wrangler.jsonc` routes only
-`jicsaw.com/moltambo*`, `jicsaw.com/langli*` and `jicsaw.com/products/*`
-(the apps' App Store support and privacy URLs, and their icons) here; CSS is
-inlined (`experimental.inlineCss`) so those pages render without the rest of
-the site.
+**Where it's served (2026-12-01):** all of jicsaw.com (route `jicsaw.com/*`;
+preview https://jicsaw-company.jicsaw.workers.dev). jicsaw.com used to be the
+store, now Talleaves (repo jicsawcompany/talleaves):
+
+- `public/_redirects` sends the old store pages (`/product/*`, `/men`,
+  `/order/*`, the order emails' cancel links...) to the Talleaves site, query
+  strings kept, and `/energy/*` to morgrid.com. They point at the Talleaves
+  preview, talleaves.jicsaw.workers.dev; switch them to https://talleaves.com
+  once that domain is set up.
+- `jicsaw.com/media/*` and `jicsaw.com/shop/media/*` stay routed to the old
+  store Worker `jicsaw-shop` (the product-image proxy that Stripe pages and
+  order emails load), and `www.jicsaw.com/*` too, which 308s to the apex.
+  Retire them once the backend's `POD_MEDIA_BASE` is talleaves.com.
 
 Product facts live in `src/lib/products.ts`, the apps' support and privacy
 text in `src/lib/apps.ts`: keep both true to what each product does. App

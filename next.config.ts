@@ -5,9 +5,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "export",
   images: { unoptimized: true },
-  // CSS goes inline in each page, so a page renders correctly even where only
-  // its own path is routed here (jicsaw.com/moltambo and /langli while the
-  // rest of jicsaw.com is still the store; see wrangler.jsonc).
+  // CSS goes inline in each page (it was routed page by page on jicsaw.com
+  // before it took over the whole host, 2026-12-01).
   experimental: { inlineCss: true },
 };
 

@@ -1,20 +1,17 @@
 {
   // Jicsaw LLC's company site (2026-11-30). Static files only: `npm run
-  // deploy` builds ./out and uploads it. Preview at
-  // jicsaw-company.jicsaw.workers.dev; it takes over jicsaw.com once the
-  // store (apps/shop, Talleaves) has moved to talleaves.com.
+  // deploy` builds ./out and uploads it. Live at
+  // jicsaw.com; preview at jicsaw-company.jicsaw.workers.dev.
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "jicsaw-company",
   "compatibility_date": "2026-11-07",
   "workers_dev": true,
-  // Until jicsaw.com is this site, only the apps' support and privacy pages
-  // (the URLs in App Store Connect) and the product icons they show are
-  // routed here; routes beat the store's own routes when more specific.
-  "routes": [
-    { "pattern": "jicsaw.com/moltambo*", "zone_name": "jicsaw.com" },
-    { "pattern": "jicsaw.com/langli*", "zone_name": "jicsaw.com" },
-    { "pattern": "jicsaw.com/products/*", "zone_name": "jicsaw.com" }
-  ],
+  // The whole of jicsaw.com since 2026-12-01. Two more specific routes,
+  // jicsaw.com/media/* and jicsaw.com/shop/media/*, stay on the old store
+  // Worker (jicsaw-shop): it proxies the product images Stripe pages and
+  // order emails load. www.jicsaw.com/* is also jicsaw-shop's, which 308s
+  // it here. Old store pages redirect to Talleaves (public/_redirects).
+  "routes": [{ "pattern": "jicsaw.com/*", "zone_name": "jicsaw.com" }],
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",

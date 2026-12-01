@@ -1,0 +1,45 @@
+# jicsaw.com is the company site (2026-12-01). It used to be the store, now
+# Talleaves; old store links go to the Talleaves site. Until talleaves.com is
+# set up that's its preview address: change TALLEAVES below to
+# https://talleaves.com then (302s, so nothing is cached for good).
+# /media/* and /shop/media/* never reach this file: they're routed to the
+# old store Worker (jicsaw-shop), which proxies product images that Stripe
+# pages and order emails load from jicsaw.com.
+
+# Morgrid's old daily emails link to jicsaw.com/energy.
+/energy https://morgrid.com/energy 302
+/energy/* https://morgrid.com/energy/:splat 302
+
+# Store pages. Stripe returns and the cancel link in order emails
+# (/order/cancel?session_id=...&t=...) carry their query string along.
+/order https://talleaves.jicsaw.workers.dev/order 302
+/order/* https://talleaves.jicsaw.workers.dev/order/:splat 302
+/cart https://talleaves.jicsaw.workers.dev/cart 302
+/app/* https://talleaves.jicsaw.workers.dev/app/:splat 302
+/product/* https://talleaves.jicsaw.workers.dev/product/:splat 302
+/brands https://talleaves.jicsaw.workers.dev/brands 302
+/brands/* https://talleaves.jicsaw.workers.dev/brands/:splat 302
+/saved https://talleaves.jicsaw.workers.dev/saved 302
+/search https://talleaves.jicsaw.workers.dev/search 302
+/deals https://talleaves.jicsaw.workers.dev/deals 302
+/terms https://talleaves.jicsaw.workers.dev/terms 302
+/support https://talleaves.jicsaw.workers.dev/support 302
+/catalog.json https://talleaves.jicsaw.workers.dev/catalog.json 302
+/new https://talleaves.jicsaw.workers.dev/new 302
+/new/* https://talleaves.jicsaw.workers.dev/new/:splat 302
+/men https://talleaves.jicsaw.workers.dev/men 302
+/men/* https://talleaves.jicsaw.workers.dev/men/:splat 302
+/women https://talleaves.jicsaw.workers.dev/women 302
+/women/* https://talleaves.jicsaw.workers.dev/women/:splat 302
+/kids https://talleaves.jicsaw.workers.dev/kids 302
+/kids/* https://talleaves.jicsaw.workers.dev/kids/:splat 302
+/footwear https://talleaves.jicsaw.workers.dev/footwear 302
+/footwear/* https://talleaves.jicsaw.workers.dev/footwear/:splat 302
+/accessories https://talleaves.jicsaw.workers.dev/accessories 302
+/accessories/* https://talleaves.jicsaw.workers.dev/accessories/:splat 302
+/equipment https://talleaves.jicsaw.workers.dev/accessories 302
+/equipment/* https://talleaves.jicsaw.workers.dev/accessories/:splat 302
+/discover https://talleaves.jicsaw.workers.dev/discover 302
+/preowned https://talleaves.jicsaw.workers.dev/preowned 302
+/shop https://talleaves.jicsaw.workers.dev/ 302
+/shop/* https://talleaves.jicsaw.workers.dev/:splat 302
