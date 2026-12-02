@@ -1,5 +1,6 @@
 // Jicsaw LLC's products, as the company site lists them (the user's list,
-// 2026-11-30). Keep every line true to what the product does today.
+// 2026-11-30), learning apps first: Jicsaw makes learning software and tools
+// (the user, 2026-12-01). Keep every line true to what the product does today.
 export interface Product {
   id: "morgrid" | "talleaves" | "twistwise" | "moltambo" | "langli";
   name: string;
@@ -15,37 +16,6 @@ export interface Product {
 }
 
 export const PRODUCTS: Product[] = [
-  {
-    id: "morgrid",
-    name: "Morgrid",
-    icon: "/products/morgrid.png",
-    kind: "Energy software · Web and iPhone",
-    line: "Market intelligence for energy storage.",
-    text: "Live prices from U.S. grid operators, a map of every battery site, day-ahead battery plans and full-year backtests.",
-    href: "https://morgrid.com",
-    cta: "Visit morgrid.com",
-  },
-  {
-    id: "talleaves",
-    name: "Talleaves",
-    icon: "/products/talleaves.png",
-    kind: "Store · Apparel and goods",
-    line: "Grow beyond ordinary.",
-    text: "Clothing, drinkware and goods for the outdoors, made for your order and shipped direct.",
-    // talleaves.com once it's live (the user is buying it).
-    href: "https://talleaves.jicsaw.workers.dev",
-    cta: "Shop Talleaves",
-  },
-  {
-    id: "twistwise",
-    name: "Twistwise",
-    icon: "/products/twistwise.png",
-    kind: "iPhone app · Puzzles",
-    line: "A 3D cube solver.",
-    text: "Paint your cube's stickers or scan each side with the camera, then follow the solution one written move at a time while the 3D cube turns with you.",
-    href: "https://twistwise.pages.dev",
-    cta: "See Twistwise",
-  },
   {
     id: "moltambo",
     name: "Moltambo",
@@ -67,5 +37,36 @@ export const PRODUCTS: Product[] = [
     href: "/langli",
     cta: "About Langli",
     status: "Coming soon to the App Store",
+  },
+  {
+    id: "twistwise",
+    name: "Twistwise",
+    icon: "/products/twistwise.png",
+    kind: "iPhone app · Puzzles",
+    line: "A 3D cube solver.",
+    text: "Paint your cube's stickers or scan each side with the camera, then follow the solution one written move at a time while the 3D cube turns with you.",
+    href: "https://twistwise.pages.dev",
+    cta: "See Twistwise",
+  },
+  {
+    id: "morgrid",
+    name: "Morgrid",
+    icon: "/products/morgrid.png",
+    kind: "Energy software · Web and iPhone",
+    line: "Market intelligence for energy storage.",
+    text: "Live prices from U.S. grid operators, a map of every battery site, day-ahead battery plans and full-year backtests.",
+    href: "https://morgrid.com",
+    cta: "Visit morgrid.com",
+  },
+  {
+    id: "talleaves",
+    name: "Talleaves",
+    icon: "/products/talleaves.png",
+    kind: "Store · Apparel and goods",
+    line: "Grow beyond ordinary.",
+    text: "Clothing, drinkware and goods for the outdoors, made for your order and shipped direct.",
+    // talleaves.com once it's live (the user is buying it).
+    href: "https://talleaves.jicsaw.workers.dev",
+    cta: "Shop Talleaves",
   },
 ];

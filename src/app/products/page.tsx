@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ProductCard } from "@/components/ProductCard";
 import { PRODUCTS } from "@/lib/products";
 
-export const metadata: Metadata = { title: "Products", description: "Morgrid, Talleaves, Twistwise, Moltambo and Langli, from Jicsaw LLC." };
+export const metadata: Metadata = { title: "Products", description: "Moltambo, Langli, Twistwise, Morgrid and Talleaves, from Jicsaw LLC." };
 
 export default function ProductsPage() {
   return (

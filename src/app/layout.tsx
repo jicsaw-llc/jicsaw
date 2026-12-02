@@ -10,7 +10,7 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "sw
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: "Jicsaw", template: "%s | Jicsaw" },
-  description: "Jicsaw LLC makes Morgrid, Talleaves, Twistwise, Moltambo and Langli.",
+  description: "Jicsaw makes learning software and tools: Moltambo, Langli, Twistwise and Morgrid.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
