@@ -1,7 +1,7 @@
 // The support and privacy pages Apple asks every app for (App Store Connect:
 // Support URL https://jicsaw.com/<app>, Privacy Policy URL
 // https://jicsaw.com/<app>/privacy). Keep them true to what each app does:
-// the apps live in jicsawcompany/moltambo and jicsawcompany/langli.
+// the apps live in jicsaw-llc/moltambo and jicsaw-llc/langli.
 export interface AppInfo {
   id: "moltambo" | "langli";
   name: string;
