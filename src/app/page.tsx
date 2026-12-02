@@ -12,7 +12,7 @@ export default function Home() {
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-forest">Learning software and tools</p>
           <h1 className="mt-4 max-w-3xl text-balance text-5xl font-semibold leading-[1.04] tracking-[-0.03em] sm:text-7xl">Learn by doing.</h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-            Jicsaw makes apps that teach through practice and tools that explain what they show. Master the times tables with Moltambo, speak a new language with Langli, solve the cube with Twistwise, and read the energy grid with Morgrid.
+            Jicsaw builds apps that teach by practice. Learn the times tables with Moltambo, speak a new language with Langli, and solve the 3D cube with Twistwise.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Link href="/products" className="rounded-full bg-ink px-6 py-3.5 text-[15px] font-semibold text-white hover:bg-black">
