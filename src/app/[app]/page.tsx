@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { APPS, getApp, proText } from "@/lib/apps";
+import { APPS, getApp, priceText } from "@/lib/apps";
 import { SUPPORT_EMAIL } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -10,7 +10,7 @@ export const generateStaticParams = () => APPS.map((a) => ({ app: a.id }));
 
 export async function generateMetadata({ params }: { params: Promise<{ app: string }> }): Promise<Metadata> {
   const app = getApp((await params).app);
-  return app ? { title: `${app.name}: support`, description: `${app.name}: ${app.tagline} Help, subscriptions and contact.` } : {};
+  return app ? { title: `${app.name}: support`, description: `${app.name}: ${app.tagline} Help, price and contact.` } : {};
 }
 
 export default async function AppPage({ params }: { params: Promise<{ app: string }> }) {
@@ -22,7 +22,12 @@ export default async function AppPage({ params }: { params: Promise<{ app: strin
       <h1 className="mt-6 text-4xl font-semibold tracking-tight sm:text-5xl">{app.name}</h1>
       <p className="mt-2 text-xl font-medium text-forest">{app.tagline}</p>
       <p className="mt-5 text-lg leading-relaxed text-muted">{app.intro}</p>
-      <p className="mt-6 inline-block rounded-full bg-sage px-3 py-1.5 text-sm font-semibold text-forest">Coming soon to the App Store</p>
+      <div className="mt-6 flex flex-wrap items-center gap-3">
+        <span className="inline-block rounded-full bg-sage px-3 py-1.5 text-sm font-semibold text-forest">Coming soon to the App Store</span>
+        <a href={app.web} className="inline-block rounded-full bg-ink px-4 py-1.5 text-sm font-semibold text-white">
+          Try it in your browser
+        </a>
+      </div>
 
       <div className="mt-12 grid gap-4 sm:grid-cols-2">
         {app.features.map(([title, text]) => (
@@ -46,16 +51,26 @@ export default async function AppPage({ params }: { params: Promise<{ app: strin
           </p>
         </div>
         <div>
-          <h3 className="font-semibold text-ink">{app.name} Pro</h3>
-          <p className="mt-1">{proText(app.name)}</p>
+          <h3 className="font-semibold text-ink">Price</h3>
+          <p className="mt-1">{priceText(app.name)}</p>
         </div>
         <div>
-          <h3 className="font-semibold text-ink">Cancel a subscription</h3>
-          <p className="mt-1">On your iPhone, open Settings, tap your name, then Subscriptions, choose {app.name} and tap Cancel Subscription. Deleting the app doesn&apos;t cancel it.</p>
+          <h3 className="font-semibold text-ink">A new iPhone</h3>
+          <p className="mt-1">Download {app.name} again from the App Store with the same Apple ID; you won&apos;t be charged again. Your progress is kept on each iPhone, so it starts fresh on a new one.</p>
         </div>
         <div>
-          <h3 className="font-semibold text-ink">Restore a purchase</h3>
-          <p className="mt-1">On a new iPhone, open {app.name}&apos;s subscription screen and tap Restore Purchases, signed in with the Apple ID you subscribed with.</p>
+          <h3 className="font-semibold text-ink">Your progress</h3>
+          <p className="mt-1">Tap the person button on {app.name}&apos;s home screen (or Your progress in Settings) to see your streak and scores, and Share my progress to send them through the share sheet.</p>
+        </div>
+        <div>
+          <h3 className="font-semibold text-ink">On the web</h3>
+          <p className="mt-1">
+            Try {app.name} in a browser at{" "}
+            <a href={app.web} className="font-semibold text-ink underline underline-offset-4">
+              {app.web.replace("https://", "")}
+            </a>
+            . Progress there is kept in that browser.
+          </p>
         </div>
         <div>
           <h3 className="font-semibold text-ink">Refunds</h3>
